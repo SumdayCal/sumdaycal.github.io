@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "app.sumday",
+    "sha256_cert_fingerprints": ["76:C6:72:D8:C9:D3:5B:EE:EF:AC:C1:B6:67:57:A1:4F:87:C3:79:5C:CF:2C:89:8C:86:34:82:F4:6C:18:97:22"]
+  }
+}]
