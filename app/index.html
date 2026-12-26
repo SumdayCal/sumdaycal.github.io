@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Sumday</title>
+<link rel="icon" href="../icon.svg">
+<link rel="stylesheet" href="../style.css">
+<script>
+// When Sumday is on Google Play, set PLAY_READY to true: the page then sends on to Play with the invite's code
+// (Install Referrer), and Sumday opens the invite after installing. The code is only in the part after "#",
+// which browsers never send to this site.
+var PLAY_READY = false;
+var PLAY = "https://play.google.com/store/apps/details?id=app.sumday";
+if (PLAY_READY) {
+  var code = location.hash.replace(/^#/, "");
+  location.replace(code ? PLAY + "&referrer=" + encodeURIComponent(code) : PLAY);
+}
+</script>
+</head>
+<body>
+<header><div class="wrap">
+  <img src="../icon.svg" alt="">
+  <div>
+    <h1>Sumday</h1>
+    <p>Notify my calendar</p>
+  </div>
+</div></header>
+<main class="wrap">
+<p><strong>הוזמנת לקטגוריה משותפת ב-Sumday.</strong> בטלפון שבו Sumday מותקנת, הקישור פותח את ההזמנה באפליקציה.</p>
+<p>Sumday בהרצה כרגע, ובקרוב תהיה זמינה ב-Google Play. בינתיים אפשר להשיב למי ששלח את ההזמנה עם כתובת ה-Gmail, ולקבל את היומן לצפייה ביומן גוגל.</p>
+<p lang="en" dir="ltr">You were invited to a shared category in Sumday. On a phone with Sumday, the link opens the invite in the app. Sumday is in testing and will be on Google Play soon. Meanwhile, reply to whoever sent the invite with your Gmail address to see the calendar in Google Calendar.</p>
+</main>
+</body>
+</html>
